@@ -1,9 +1,9 @@
 # Did-He-Split
 
-An AI-powered expense-sharing tool built for **Emerging Technologies: A Primer**.
+An AI-powered expense-sharing tool.
 It scans receipt photos using **Tesseract OCR**, extracts structured items/taxes/totals using an **LLM**, assigns items to group members from plain-English instructions, splits tax & service charge proportionally, and minimizes settlement transfers inside **Excel** (orchestrated with **UiPath Studio**).
 
-## Quick Setup (for teammates)
+## Quick Setup 
 
 1. **Install prerequisites:**
    - Python 3.10+ with packages:
@@ -53,8 +53,3 @@ It scans receipt photos using **Tesseract OCR**, extracts structured items/taxes
 - `receipts/` — receipt photos for testing/evaluation
 - `Main.xaml`, `project.json` — UiPath Studio project files
 - `.env.example` — template for API keys (`.env` is gitignored)
-
-## Important Notes
-
-- Never commit `.env` or real API keys.
-- Only log real measured test results in `5_EvalLog` for evaluation.
