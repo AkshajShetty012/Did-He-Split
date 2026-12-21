@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "name": "Masala Dosa",
+      "qty": 1.0,
+      "unit_price": 120.0,
+      "line_total": 120.0
+    },
+    {
+      "name": "Filter Coffee",
+      "qty": 1.0,
+      "unit_price": 60.0,
+      "line_total": 60.0
+    },
+    {
+      "name": "Paneer Wrap",
+      "qty": 1.0,
+      "unit_price": 180.0,
+      "line_total": 180.0
+    },
+    {
+      "name": "Margherita Pizza",
+      "qty": 1.0,
+      "unit_price": 400.0,
+      "line_total": 400.0
+    },
+    {
+      "name": "Garlic Bread",
+      "qty": 1.0,
+      "unit_price": 140.0,
+      "line_total": 140.0
+    }
+  ],
+  "subtotal": 900.0,
+  "tax": 45.0,
+  "service_charge": 90.0,
+  "total": 1035.0,
+  "computed_total": 1035.0,
+  "difference": 0.0,
+  "validation_status": "OK",
+  "parser_used": "fallback_regex"
+}

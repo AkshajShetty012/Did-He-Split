@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "name": "CHEESE OMELETTE",
+      "qty": 2.0,
+      "unit_price": 249.0,
+      "line_total": 498.0
+    },
+    {
+      "name": "PANEER KULCHA",
+      "qty": 2.0,
+      "unit_price": 195.0,
+      "line_total": 390.0
+    },
+    {
+      "name": "FOCASIA SANDWICH",
+      "qty": 1.0,
+      "unit_price": 359.0,
+      "line_total": 359.0
+    },
+    {
+      "name": "HOT COFFEE",
+      "qty": 2.0,
+      "unit_price": 85.0,
+      "line_total": 170.0
+    },
+    {
+      "name": "MINERAL WATER",
+      "qty": 1.0,
+      "unit_price": 55.0,
+      "line_total": 55.0
+    }
+  ],
+  "subtotal": 1472.0,
+  "tax": 73.6,
+  "service_charge": 0.0,
+  "total": 1545.6,
+  "computed_total": 1545.6,
+  "difference": 0.0,
+  "validation_status": "OK",
+  "parser_used": "llm:groq"
+}

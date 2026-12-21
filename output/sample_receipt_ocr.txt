@@ -1,0 +1,10 @@
+CAFE SAMPLE BILL
+Masala Dosa 120.00
+Filter Coffee 60.00
+Paneer Wrap 180.00
+Margherita Pizza 400.00
+Garlic Bread 140.00
+Subtotal 900.00
+GST 45.00
+Service Charge 90.00
+Grand Total 1035.00

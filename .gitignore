@@ -1,0 +1,17 @@
+# Secrets (NEVER commit your real API key)
+.env
+
+# UiPath generated / temp files
+.local/
+~*.xaml
+.tmh/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Excel temp lock files
+~$*.xlsx
+
+# Optional: generated debug artifacts (keep sample_receipt if desired)
+# output/
